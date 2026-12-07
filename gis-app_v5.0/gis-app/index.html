@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>XX市学区范围绘制工具</title>
+    <title>湘潭市学区智能调整工具</title>
     <!-- 使用国内 CDN 加速 -->
     <!-- OpenLayers 8.2.0 -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/openlayers/8.2.0/ol.css">
@@ -16,6 +16,7 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/Turf.js/6.5.0/turf.min.js"></script>
     <!-- 本地样式 -->
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="theme.css">
     <!-- 图片配准工具样式 -->
     <link rel="stylesheet" href="image-overlay.css">
     <script>
@@ -53,6 +54,19 @@
     </script>
 </head>
 <body>
+    <div id="login-overlay" class="login-overlay">
+        <form id="login-form" class="login-card">
+            <img src="education-logo.png" class="login-logo" alt="湘潭教育">
+            <h2>湘潭市学区智能调整工具</h2>
+            <p class="login-subtitle">欢迎登录学区管理平台</p>
+            <label for="login-username">用户名</label>
+            <input id="login-username" autocomplete="username" placeholder="请输入用户名" required>
+            <label for="login-password">密码</label>
+            <input id="login-password" type="password" autocomplete="current-password" placeholder="请输入密码" required>
+            <p id="login-error" class="login-error" role="alert"></p>
+            <button class="login-submit" type="submit">登 录</button>
+        </form>
+    </div>
     <!-- 页面加载进度条 -->
     <div id="pageLoader" class="page-loader">
         <div class="loader-content">
@@ -62,7 +76,7 @@
                 <div class="spinner-ring"></div>
             </div>
             <div class="loader-text">
-                <h3><i class="fas fa-map-marked-alt"></i> 学区绘制工具</h3>
+                <h3><i class="fas fa-map-marked-alt"></i> 湘潭市学区智能调整工具</h3>
                 <p id="loaderStatus">正在加载资源...</p>
             </div>
             <div class="loader-progress">
@@ -85,8 +99,9 @@
     <!-- 标题栏 -->
     <div class="header">
         <div>
-            <h1><i class="fas fa-map"></i> XX市学区范围绘制工具</h1>
+            <h1><img src="education-logo.png" alt="湘潭教育"> 湘潭市学区智能调整工具</h1>
         </div>
+    <div class="header-account"><span id="current-username"></span><button id="logout" type="button">退出登录</button></div>
     </div>
 
     <!-- 主内容区域 -->
@@ -497,6 +512,8 @@
         </div>
     </div>
 
+    <script src="lib/crypto-js.min.js"></script>
+    <script src="login.js"></script>
     <script src="image-overlay.js"></script>
     <script src="app.js"></script>
 </body>

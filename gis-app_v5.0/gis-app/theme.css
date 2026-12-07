@@ -1,0 +1,72 @@
+/* 湘潭教育一张图深蓝主题 */
+.page-loader { background: radial-gradient(ellipse at 50% 30%, #153e6d, #071a30 68%); }
+.header { background: linear-gradient(130deg, #103a76, #173b70 55%, #102e5a); border-bottom: 1px solid #285487; color: #e3efff; }
+.header h1 img { width: 36px; height: 36px; object-fit: contain; }
+.header-account { display:flex; align-items:center; gap:12px; font-size:13px; }
+.header-account button { background:#153a61; border:1px solid #35648e; color:#e3efff; border-radius:5px; padding:6px 10px; cursor:pointer; }
+.sidebar, .group-manager-section, .assist-manager-section, .group-file-list, .group-file-list .jsonFileList, .assist-file-list, .json-file-list, .status-section, .key-manager-content { background:#0c2848; color:#e3efff; border-color:#285985; }
+.group-manager-header, .group-file-header, .assist-file-list-header, .json-file-list-header, .key-manager-header { background:#153e6b; color:#e3efff; }
+.group-tabs, .global-controls, .file-list-controls { background:#102e50; border-color:#294b6c; }
+.group-tab { background:#102e50; color:#a8c1db; }
+.group-tab:hover, .group-tab.active { background:#1b4773; color:#e3efff; border-bottom-color:#42adf5; }
+.group-tab.active .group-count { background:#387ef0; }
+.json-file-item, .assist-file-item { background:#0c2848; color:#e3efff; border-color:#294b6c; }
+.json-file-item:hover, .assist-file-item:hover, .json-file-item.selected, .assist-file-item.selected { background:#1b4773; }
+.json-file-name, .assist-file-name { color:#e3efff; }
+.json-file-meta, .assist-file-meta, .no-data, .status-info { color:#a8c1db; }
+.file-search-box, .file-search-box input, .toolbar-search input { background:#0a223e; color:#e3efff; border-color:#355675; }
+.file-search-box input::placeholder, .toolbar-search input::placeholder { color:#9ab2ce; }
+.floating-toolbar, .search-results-panel, .opacity-control-panel { background:#0c2848; color:#e3efff; border:1px solid #285985; }
+.toolbar-group button, .map-controls button, .layer-controls button { background:#153a61; color:#e3efff; border-color:#35648e; }
+.toolbar-group button:hover, .map-controls button:hover, .layer-controls button:hover { background:#1b4773; color:#fff; }
+.sidebar-toggle { background:#153e6b; }
+.sidebar.collapsed > :not(.sidebar-toggle) { display:none !important; }
+.sidebar.collapsed { background:#102e50; }
+.login-overlay { position:fixed; inset:0; z-index:1000000; display:flex; align-items:center; justify-content:center; padding:24px; overflow:auto; background:radial-gradient(ellipse at 50% 30%, #153e6d, #071a30 68%); color:#e3efff; }
+.login-overlay[hidden] { display:none; }
+.login-card { width:100%; max-width:420px; padding:36px; border:1px solid #285985; border-radius:12px; background:#0c2848; box-shadow:0 18px 55px #0006; }
+.login-logo { display:block; width:64px; height:64px; object-fit:contain; margin:0 auto 16px; }
+.login-card h2 { text-align:center; font-size:23px; line-height:1.4; }
+.login-subtitle { text-align:center; color:#a8c1db; font-size:14px; margin:8px 0 28px; }
+.login-card label { display:block; margin:16px 0 8px; font-size:14px; color:#d9eaff; }
+.login-card input { width:100%; padding:12px; color:#e3efff; background:#0a223e; border:1px solid #355675; border-radius:6px; font:inherit; outline:none; }
+.login-card input:focus { border-color:#4baaff; box-shadow:0 0 0 3px #4baaff33; }
+.login-card input::placeholder { color:#9ab2ce; }
+.login-error { min-height:22px; margin-top:10px; color:#ffaaa7; font-size:13px; }
+.login-submit { width:100%; padding:12px; border:0; border-radius:6px; background:#387ef0; color:white; font-size:16px; cursor:pointer; }
+.login-submit:hover { background:#4b90ff; }
+@media (max-width:768px) {
+ .header h1 { font-size:15px; }
+ .header h1 img { width:30px; height:30px; }
+ .header-account { gap:6px; }
+ .sidebar.collapsed { flex:0 0 40px; max-height:40px; }
+ .sidebar-left .sidebar-toggle, .sidebar-right .sidebar-toggle { left:auto; right:10px; top:5px; transform:none; }
+ .sidebar-left .sidebar-toggle:hover, .sidebar-right .sidebar-toggle:hover { left:auto; right:10px; width:30px; }
+}
+
+/* 文件状态在深色主题中保持清晰，同时保留锁定和标星提示。 */
+.json-file-item.locked, .assist-file-item.locked { background:#442b3a; border-left-color:#f06464; }
+.json-file-item.locked:hover, .assist-file-item.locked:hover { background:#573447; }
+.json-file-item.starred { background:#403b2c; border-left-color:#f5b842; }
+.json-file-item.starred:hover { background:#514a31; }
+.json-file-item.locked.starred { background:#442b3a; border-left-color:#f06464; }
+.json-file-item.selected, .assist-file-item.selected,
+.json-file-item.locked.selected, .assist-file-item.locked.selected,
+.json-file-item.starred.selected, .json-file-item.locked.starred.selected { background:#1b4773; border-left-color:#42adf5; }
+.json-file-item.hidden-file, .assist-file-item.hidden-file { background:#142a40; }
+.json-file-item.hidden-file .json-file-name, .assist-file-item.hidden-file .assist-file-name { color:#b2c5d9; }
+.json-file-item .lock-icon, .assist-file-item .lock-icon { color:#ff7777; }
+.status-info { background:#102e50; border-color:#294b6c; color:#a8c1db; }
+.status-info span { color:#e3efff; }
+.key-manager-section { background:#0c2848; border-color:#285985; }
+.key-status { background:#102e50; }
+.key-status-label { color:#a8c1db; }
+.key-status-value { color:#e3efff; }
+.btn-toggle-group-lock { background:#153a61; color:#e3efff; border:1px solid #35648e; border-radius:6px; padding:8px 10px; cursor:pointer; }
+.btn-toggle-group-lock:hover { background:#1b4773; }
+
+/* 地图操作移至右下角，避开顶部绘图工具栏和底部地图版权信息。 */
+.map-controls { top:auto; right:15px; bottom:40px; }
+.layer-controls { top:auto; right:65px; bottom:40px; }
+.opacity-control-panel { top:auto; right:65px; bottom:145px; }
+.opacity-header { color:#e3efff; }
